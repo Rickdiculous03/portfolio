@@ -21,6 +21,7 @@ export default function Navbar({ scrollY, onNavigate }) {
         </button>
 
         <div className={`nav-links ${menuOpen ? "open" : ""}`}>
+          <button onClick={() => scrollToSection("background")}>Background</button>
           <button onClick={() => scrollToSection("work")}>My Work</button>
           <button onClick={() => scrollToSection("contact")}>Contact</button>
           <a

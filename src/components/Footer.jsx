@@ -11,7 +11,7 @@ export default function Footer() {
           <div className="footer-links">
             <h4>Navigation</h4>
             <a href="#work" onClick={(e) => { e.preventDefault(); document.getElementById("work")?.scrollIntoView({ behavior: "smooth" }); }}>My Work</a>
-            <a href="#contact">Contact via mail by clicking on mail id</a>
+            <a href="mailto:adityasbadgujar03@gmail.com">Get in touch</a>
           </div>
 
           <div className="footer-contact">

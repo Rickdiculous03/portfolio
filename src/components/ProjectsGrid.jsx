@@ -14,7 +14,6 @@ export default function ProjectsGrid({ projects, onNavigate }) {
   return (
     <section className="projects-section" id="work">
       <div className="section-header">
-        <span className="section-label">Portfolio</span>
         <h2 className="section-title">My Work</h2>
         <p className="section-sub">
           Engineering projects spanning structural analysis, computational

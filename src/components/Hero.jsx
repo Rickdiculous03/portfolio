@@ -29,7 +29,7 @@ export default function Hero() {
           <span className="hero-name accent">Badgujar</span>
         </h1>
         <p className="hero-subtitle">
-          Graduate Student · University of Michigan
+          Mechanical Engineer · M.S., University of Michigan
         </p>
         <p className="hero-description">
           Specializing in <strong>Structural</strong> and{" "}
@@ -37,18 +37,18 @@ export default function Hero() {
           engineering challenges into precise, simulation-driven solutions.
         </p>
         <div className="hero-cta">
-          <button className="btn-primary" onClick={scrollToWork}>
+          <a
+            href="mailto:adityasbadgujar03@gmail.com"
+            className="btn-primary"
+          >
+            Get In Touch
+          </a>
+          <button className="btn-secondary" onClick={scrollToWork}>
             View My Work
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
               <path d="m6 9 6 6 6-6" />
             </svg>
           </button>
-          <a
-            href="mailto:adityasbadgujar03@gmail.com"
-            className="btn-secondary"
-          >
-            Get In Touch
-          </a>
         </div>
 
         <div className="hero-stats">
@@ -58,7 +58,7 @@ export default function Hero() {
           </div>
           <div className="stat-divider"></div>
           <div className="stat">
-            <span className="stat-num">5+</span>
+            <span className="stat-num">3+</span>
             <span className="stat-label">Years Experience</span>
           </div>
           <div className="stat-divider"></div>

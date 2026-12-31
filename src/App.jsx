@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { projects } from "./data/projects";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Background from "./components/Background";
 import ProjectsGrid from "./components/ProjectsGrid";
 import Footer from "./components/Footer";
 import ProjectDetail from "./pages/ProjectDetail";
@@ -39,6 +40,7 @@ function App() {
       <Navbar scrollY={scrollY} onNavigate={navigateTo} />
       <main>
         <Hero />
+        <Background projects={projects} onNavigate={navigateTo} />
         <ProjectsGrid projects={projects} onNavigate={navigateTo} />
       </main>
       <Footer />

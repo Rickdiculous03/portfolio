@@ -21,6 +21,11 @@ import methp3Img1 from '../assets/proj3-meth1.webp'
 import obj3Img1 from '../assets/proj3-obj1.webp'
 import val3Img1 from '../assets/proj3-val1.webp'
 import p3Img1 from '../assets/proj3-img1.webp'
+import p3Chaboche from '../assets/p3-chaboche.webp'
+import p3Force from '../assets/p3-force-displacement.webp'
+import p3Tension from '../assets/p3-tension.webp'
+import p3Compression from '../assets/p3-compression.webp'
+import p3Loading from '../assets/p3-loading.webp'
 import p4i1 from '../assets/p4-i1.webp'
 import p4i2 from '../assets/p4-i2.webp'
 import p4i3 from '../assets/p4-i3.webp'
@@ -78,7 +83,7 @@ export const projects = [
     slug: "battery-tray-fea",
     title: "Elect. Vehicle Battery Enclosure Structural Development",
     shortDesc: "Analyzed the industry shift to structural EV battery packs and validated a 41% stiffness improvement in a baseline enclosure design using FEA modal analysis in Abaqus.",
-    year: "2025",
+    year: "2025–2026",
     tags: ["FEA", "ANSYS", "Structural Analysis", "Automotive"],
     // image: null, // replace with: import img from '../assets/project1.jpg'
     coverColor: "#2D4A3E",
@@ -155,46 +160,63 @@ The simulation produced a numerical SCF of 2.036, which showed strong agreement 
   },
   {
     id: 3,
-    image: p4Cover,          // Card thumbnail
-    // images: [p1Img1],   // Gallery in detail view
+    image: p4Cover,          // Card thumbnail (yield-surface diagram)
     slug: "kinematic-hardening",
     title: "Low-Cycle Fatigue Simulation & Analysis",
-    shortDesc: "Kinematic Hardening Model Validation via Low-Cycle Fatigue (LCF) Analysis",
-    tags: ["Plasticity", "Material Science", "ANSYS"],
-    // image: null,
+    shortDesc: "Validated a Chaboche hardening model for SA508 Gr.3 steel in Abaqus: failure predicted at the 64th cycle against the 75th in published tests (85.33%).",
+    year: "2024",
+    tags: ["Plasticity", "Material Science", "Abaqus"],
     coverColor: "#3D2B1F",
-    description: `This project validated a kinematic hardening model for SA508 Gr.3 low-alloy steel, a material widely used in critical structural components like nuclear reactors and pressure vessels. The study focused on the material's behavior under Very Low-Cycle Fatigue (VLCF), which involves failure in a small number of cycles (10-100) due to large plastic strains. By leveraging the Chaboche hardening model, this work successfully correlated Finite Element Analysis (FEA) simulations with existing experimental data to confirm the accuracy of the computational model.`,
+    // All values on this page come from public/reports/proj3report.pdf
+    description: `This project studied the low-cycle fatigue behavior of SA508 Gr.3 steel, a low-alloy steel used in critical structural components such as nuclear reactors and pressure vessels. Extreme cyclic loading, for example during an earthquake, can cause very low-cycle fatigue (VLCF), where failure typically occurs within 10 to 100 cycles.
 
-  objective: `The core objective was to validate the kinematic hardening behavior of SA508 Gr.3 steel under strain-controlled fatigue testing. This was accomplished by 
+The work validated a finite element model in Abaqus against published experiments by J.-M. Lee et al. It was completed with Raj Kachhadiya at the University of Michigan.`,
 
-a. Performing Finite Element Method (FEM) simulations in ABAQUS to predict the material's performance.
+    objective: `To test how accurately an Abaqus model with Chaboche hardening predicts the fatigue life of a notched compact tension, C(T), specimen under displacement-controlled cyclic loading, by comparing the simulated failure cycle with the experimental one.`,
 
-b. Correlating the simulation results with experimental data to confirm the accuracy of the modeling approach.`,
+    methodology: [
+      {
+        text: `Material: Tensile properties of SA508 Gr.3 were referenced from the published tests: ultimate tensile strength 610 MPa, minimum tensile strength 550 MPa and initial yield stress 498.8 MPa. Density, Poisson's ratio and modulus of elasticity were taken from ASME Section II Part D M, 2023.`,
+        images: [{ src: obj3Img1, caption: "True stress-strain curve from tensile test" }],
+      },
+      {
+        text: `Finite element model: The notched C(T) test was modeled in 3D in Abaqus with second-order solid brick elements with reduced integration (C3D20R) and a 0.5 mm element size at the notch tip.`,
+        images: [
+          { src: methp3Img1, caption: "C(T) test standard coupon dimensions" },
+          { src: val3Img1, caption: "Mesh geometry from Abaqus" },
+        ],
+      },
+      {
+        text: `Loading: Five sets of increasing displacement amplitude were applied, each with twenty fully reversed triangular cycles. The displacement was applied to one pinhole while the other was fixed.`,
+        images: [{ src: p3Loading, caption: "Displacement amplitude for simulating the C(T) test" }],
+      },
+      {
+        text: `Hardening model: Abaqus's combined hardening model was used with three Chaboche back stresses. A least-squares fit of the stress-strain curve was explored in MATLAB; the analysis itself used the parameters from the experiment.`,
+        images: [{ src: p3Chaboche, caption: "MATLAB plot of the Chaboche stress-strain curve" }],
+      },
+    ],
 
-objectiveImages: [obj3Img1] ,
-  // approach: `Explain the strategy or solution direction taken.`,
+    validation: [
+      {
+        text: `Failure cycle: The experiment showed crack initiation at the 75th cycle. The simulation predicted fatigue failure at the 64th cycle, which is 85.33% of the experimental value.`,
+      },
+      {
+        text: `Stress at failure: At the 64th cycle, the stress at the notch exceeds the 610 MPa ultimate tensile strength. The peak value on the Von Mises plot is 653.96 MPa.`,
+        images: [{ src: p3Img1, caption: "Failure cycle obtained from FE analysis" }],
+      },
+      {
+        text: `Cyclic response: Alternating tension and compression raise the cyclic stresses in the notch region, which leads to fatigue failure there. The force-displacement plot shows the loading and unloading path for each displacement amplitude.`,
+        images: [
+          { src: p3Tension, caption: "Tension stresses" },
+          { src: p3Compression, caption: "Compressive stresses" },
+          { src: p3Force, caption: "Force vs. displacement" },
+        ],
+      },
+    ],
 
-  methodology: `
-a. Material and Experimental Data: The analysis was based on experimental test data for SA508 Gr.3 low-alloy steel. Material properties were referenced from ASME Section II, Part D , and the experimental data was sourced from displacement-controlled cyclic tests on notched Compact Tension (C(T)) specimens.
-
-b. Hardening Model: The Chaboche kinematic hardening model was selected for its ability to represent cyclic plasticity effectively within FEA software. The model's parameters were calibrated to trace the material's true stress-strain curve, which was obtained from experimental data.
-
-c. Finite Element Analysis (FEA): A 3D model of the notched C(T) specimen was created and meshed in ABAQUS. Boundary conditions from the experiments were applied, including five sets of increasing displacement amplitudes, with each set running for 20 cycles. The simulation was run to predict the fatigue life of the specimen under these cyclic loads.`,
-
-methodologyImages: [methp3Img1],
-  validation: `The FEA simulation successfully predicted the fatigue behavior of the material with a high degree of accuracy.
-
-a. Failure Prediction: The experimental results showed that crack initiation occurred at the 75th cycle. The FEA simulation predicted failure at approximately the 65th cycle.
-
-b. Accuracy: This represents a deviation of only 13%, validating that the FEA model and the chosen Chaboche hardening parameters provide a reliable prediction of the material's fatigue life.
-
-c. Stress Analysis: The simulation showed that the maximum Von Mises stress at the notch reached 653.96 MPa, exceeding the material's ultimate tensile strength of 610 MPa, which aligns with the predicted point of failure. The hysteresis loops from the force vs. displacement plot also captured the expected cyclic plastic behavior.`,
-
-validationImages: [val3Img1],
-  // conclusion: `Key takeaways, impact, what was learned.`,
-    skills: ["Simulia Abaqus", "Matlab", "Solidworks"],
-    images: [p3Img1],
-    //report file
+    conclusion: `The Chaboche model was effective in simulating cyclic plasticity, and the agreement with the experiment supports using finite element analysis to predict low-cycle fatigue in SA508 Gr.3 steel. Future work is to complete the MATLAB least-squares method for finding the Chaboche parameters and to consider a detailed linear regression.`,
+    skills: ["Simulia Abaqus", "Matlab"],
+    images: [],
     reportUrl: "/reports/proj3report.pdf",
   },
   {
@@ -454,7 +476,7 @@ c. The model addresses the need for a non-invasive method capable of detecting s
     slug: "dental-implant-fea",
     title: "Biomechanical Analysis of Dental Implant Stability",
     shortDesc: "An investigation into dental implant stability, combining FEA, simulation, and physical experimentation to develop a predictive mathematical model.",
-    year: "2022",
+    year: "2021–2022",
     tags: ["Biomechanics", "FEA", "Medical"],
     // image: null,
     coverColor: "#3A1A3A",
@@ -513,7 +535,7 @@ ISQ = 0.0091 * (RF) + 16.468`,
     slug: "gear-assembly-cad",
     title: "FEA Validation of a Variable-Ratio Rack and Pinion Steering System",
     shortDesc: "An end-to-end design project improving vehicle maneuverability through the development and FEA validation of a variable-ratio rack and pinion steering system.",
-    year: "2022",
+    year: "2021",
     tags: ["CAD", "Gear Design", "Machine Elements"],
     // image: null,
     coverColor: "#1A2A3A",
@@ -589,7 +611,7 @@ validationImages: [{ src: p12v1, caption: "Contact pressure analysis" },{ src: p
     slug: "worm-gear-design",
     title: "Design of a Two-Stage Gearbox for a Lifting Mechanism",
     shortDesc: "Helical and spur gearbox to achieve an 18:1 speed reduction for a 12 kW industrial lifting application.",
-    year: "2022",
+    year: "2021",
     tags: ["CAD", "Kinematics", "Machine Design"],
     // image: null,
     coverColor: "#2A3A1A",
