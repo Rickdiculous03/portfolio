@@ -179,6 +179,10 @@ import { useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
+// ── An image is either a plain import or { src, caption } ─────────────────────
+const srcOf = (img) => (typeof img === "string" ? img : img.src);
+const captionOf = (img) => (typeof img === "string" ? null : img.caption);
+
 // ── Reusable image gallery renderer ──────────────────────────────────────────
 function ImageGallery({ images, title, onLightbox }) {
   if (!images || images.length === 0) return null;
@@ -192,15 +196,18 @@ function ImageGallery({ images, title, onLightbox }) {
   return (
     <div className={`section-gallery ${getGridClass(images.length)}`}>
       {images.map((img, i) => (
-        <div key={i} className="gallery-item section-gallery-item" onClick={() => onLightbox(img)}>
-          <img src={img} alt={`${title} - image ${i + 1}`} />
-          <div className="gallery-zoom">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
-            </svg>
+        <figure key={i} className="gallery-figure">
+          <div className="gallery-item section-gallery-item" onClick={() => onLightbox(img)}>
+            <img src={srcOf(img)} alt={captionOf(img) || `${title} - image ${i + 1}`} />
+            <div className="gallery-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+            </div>
           </div>
-        </div>
+          {captionOf(img) && <figcaption className="gallery-caption">{captionOf(img)}</figcaption>}
+        </figure>
       ))}
     </div>
   );
@@ -232,15 +239,18 @@ function MainGallery({ images, title, onLightbox }) {
   if (images.length === 1) {
     return (
       <div className="detail-gallery detail-gallery-single">
-        <div className="gallery-item gallery-item-natural" onClick={() => onLightbox(images[0])}>
-          <img src={images[0]} alt={`${title} - 1`} />
-          <div className="gallery-zoom">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
-            </svg>
+        <figure className="gallery-figure">
+          <div className="gallery-item gallery-item-natural" onClick={() => onLightbox(images[0])}>
+            <img src={srcOf(images[0])} alt={captionOf(images[0]) || `${title} - 1`} />
+            <div className="gallery-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+            </div>
           </div>
-        </div>
+          {captionOf(images[0]) && <figcaption className="gallery-caption">{captionOf(images[0])}</figcaption>}
+        </figure>
       </div>
     );
   }
@@ -249,15 +259,18 @@ function MainGallery({ images, title, onLightbox }) {
     return (
       <div className="detail-gallery detail-gallery-2">
         {images.map((img, i) => (
-          <div key={i} className="gallery-item" onClick={() => onLightbox(img)}>
-            <img src={img} alt={`${title} - ${i + 1}`} />
-            <div className="gallery-zoom">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-                <circle cx="11" cy="11" r="8" />
-                <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
-              </svg>
+          <figure key={i} className="gallery-figure">
+            <div className="gallery-item" onClick={() => onLightbox(img)}>
+              <img src={srcOf(img)} alt={captionOf(img) || `${title} - ${i + 1}`} />
+              <div className="gallery-zoom">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+                </svg>
+              </div>
             </div>
-          </div>
+            {captionOf(img) && <figcaption className="gallery-caption">{captionOf(img)}</figcaption>}
+          </figure>
         ))}
       </div>
     );
@@ -266,15 +279,18 @@ function MainGallery({ images, title, onLightbox }) {
   return (
     <div className="detail-gallery detail-gallery-multi">
       {images.map((img, i) => (
-        <div key={i} className="gallery-item" onClick={() => onLightbox(img)}>
-          <img src={img} alt={`${title} - ${i + 1}`} />
-          <div className="gallery-zoom">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
-            </svg>
+        <figure key={i} className="gallery-figure">
+          <div className="gallery-item" onClick={() => onLightbox(img)}>
+            <img src={srcOf(img)} alt={captionOf(img) || `${title} - ${i + 1}`} />
+            <div className="gallery-zoom">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                <circle cx="11" cy="11" r="8" />
+                <path d="m21 21-4.35-4.35M11 8v6M8 11h6" />
+              </svg>
+            </div>
           </div>
-        </div>
+          {captionOf(img) && <figcaption className="gallery-caption">{captionOf(img)}</figcaption>}
+        </figure>
       ))}
     </div>
   );
@@ -578,7 +594,10 @@ export default function ProjectDetail({ project, onBack, onNavigate, projects })
               </svg>
             </button>
           )}
-          <img src={lightbox} alt="Enlarged view" onClick={(e) => e.stopPropagation()} />
+          <figure className="lightbox-figure" onClick={(e) => e.stopPropagation()}>
+            <img src={srcOf(lightbox)} alt={captionOf(lightbox) || "Enlarged view"} />
+            {captionOf(lightbox) && <figcaption>{captionOf(lightbox)}</figcaption>}
+          </figure>
           {lightboxList.length > 1 && (
             <button className="lightbox-arrow lightbox-arrow-right" onClick={lightboxNext}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">

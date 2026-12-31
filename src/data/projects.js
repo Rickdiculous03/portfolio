@@ -1,71 +1,71 @@
-import p1Cover from '../assets/project1-cover.jpeg'
-import p2Cover from '../assets/project2-cover.jpeg'
-import p3Cover from '../assets/project3-cover.jpeg'
-import p4Cover from '../assets/project4-cover.jpeg'
-import p5Cover from '../assets/project5-cover.jpeg'
-import p6Cover from '../assets/project6-cover.jpeg'
-import p7Cover from '../assets/project7-cover.jpeg'
-import p8Cover from '../assets/project8-cover.jpeg'
-import p9Cover from '../assets/project9-cover.jpeg'
-import p10Cover from '../assets/project10-cover.jpeg'
-import p11Cover from '../assets/project11-cover.jpeg'
-import p12Cover from '../assets/project12-cover.jpeg'
-import p13Cover from '../assets/project13-cover.jpeg'
-import p1Img1 from '../assets/proj1-img1.jpeg'
-import p1Img2 from '../assets/proj1-img2.jpeg'
-import p1Img3 from '../assets/proj1-img3.jpeg'
-import p1Img4 from '../assets/proj1-img4.jpeg'
-import methp2Img1 from '../assets/proj2-meth1.jpeg'
-import methp2Img2 from '../assets/proj2-meth2.jpeg'
-import methp3Img1 from '../assets/proj3-meth1.jpeg'
-import obj3Img1 from '../assets/proj3-obj1.jpeg'
-import val3Img1 from '../assets/proj3-val1.jpeg'
-import p3Img1 from '../assets/proj3-img1.jpeg'
-import p4i1 from '../assets/p4-i1.jpg'
-import p4i2 from '../assets/p4-i2.jpg'
-import p4i3 from '../assets/p4-i3.jpg'
-import p4i4 from '../assets/p4-i4.jpg'
-import p4i5 from '../assets/p4-i5.jpg'
-import p4i6 from '../assets/p4-i6.jpg'
-import p5i1 from '../assets/p5-i1.jpg'
-import p6i1 from '../assets/p6-i1.jpg'
-import p6i2 from '../assets/p6-i2.jpg'
-import p6i3 from '../assets/p6-i3.jpg'
-import p7i1 from '../assets/p7-i1.jpg'
-import p7i2 from '../assets/p7-i2.jpg'
-import p7i3 from '../assets/p7-i3.jpg'
-import p7i4 from '../assets/p7-i4.jpg'
-import p8i1 from '../assets/p8-i1.jpg'
-import p8i2 from '../assets/p8-i2.jpg'
-import p9i1 from '../assets/p9-i1.jpg'
-import p9i2 from '../assets/p9-i2.jpg'
-import p9i3 from '../assets/p9-i3.jpg'
-import p9i4 from '../assets/p9-i4.jpg'
-import p10i1 from '../assets/p10-i1.jpg'
-import p10i2 from '../assets/p10-i2.jpg'
-import p10i3 from '../assets/p10-i3.jpg'
-import p10i4 from '../assets/p10-i4.jpg'
-import p11m1 from '../assets/p11-meth1.jpg'
-import p11m2 from '../assets/p11-meth2.jpg'
-import p11m3 from '../assets/p11-meth3.jpg'
-import p11m4 from '../assets/p11-meth4.jpg'
-import p11m5 from '../assets/p11-meth5.jpg'
-import p11m6 from '../assets/p11-meth6.jpg'
-import p11m7 from '../assets/p11-meth7.jpg'
-import p11m8 from '../assets/p11-meth8.jpg'
-import p11m9 from '../assets/p11-meth9.jpg'
-import p12d1 from '../assets/p12-d1.jpg'
-import p12v1 from '../assets/p12-v1.jpg'
-import p12v2 from '../assets/p12-v2.jpg'
-import p12v3 from '../assets/p12-v3.jpg'
-import p12v4 from '../assets/p12-v4.jpg'
-import p12v5 from '../assets/p12-v5.jpg'
-import p12v6 from '../assets/p12-v6.jpg'
-import p12v7 from '../assets/p12-v7.jpg'
-import p13spec1 from '../assets/p13-spec1.jpg'
-import p13d1 from '../assets/p13-d1.jpg'
-import p13d2 from '../assets/p13-d2.jpg'
-import p13f1 from '../assets/p13-f1.jpg'
+import p1Cover from '../assets/project1-cover.webp'
+import p2Cover from '../assets/project2-cover.webp'
+import p3Cover from '../assets/project3-cover.webp'
+import p4Cover from '../assets/project4-cover.webp'
+import p5Cover from '../assets/project5-cover.webp'
+import p6Cover from '../assets/project6-cover.webp'
+import p7Cover from '../assets/project7-cover.webp'
+import p8Cover from '../assets/project8-cover.webp'
+import p9Cover from '../assets/project9-cover.webp'
+import p10Cover from '../assets/project10-cover.webp'
+import p11Cover from '../assets/project11-cover.webp'
+import p12Cover from '../assets/project12-cover.webp'
+import p13Cover from '../assets/project13-cover.webp'
+import p1Img1 from '../assets/proj1-img1.webp'
+import p1Img2 from '../assets/proj1-img2.webp'
+import p1Img3 from '../assets/proj1-img3.webp'
+import p1Img4 from '../assets/proj1-img4.webp'
+import methp2Img1 from '../assets/proj2-meth1.webp'
+import methp2Img2 from '../assets/proj2-meth2.webp'
+import methp3Img1 from '../assets/proj3-meth1.webp'
+import obj3Img1 from '../assets/proj3-obj1.webp'
+import val3Img1 from '../assets/proj3-val1.webp'
+import p3Img1 from '../assets/proj3-img1.webp'
+import p4i1 from '../assets/p4-i1.webp'
+import p4i2 from '../assets/p4-i2.webp'
+import p4i3 from '../assets/p4-i3.webp'
+import p4i4 from '../assets/p4-i4.webp'
+import p4i5 from '../assets/p4-i5.webp'
+import p4i6 from '../assets/p4-i6.webp'
+import p5i1 from '../assets/p5-i1.webp'
+import p6i1 from '../assets/p6-i1.webp'
+import p6i2 from '../assets/p6-i2.webp'
+import p6i3 from '../assets/p6-i3.webp'
+import p7i1 from '../assets/p7-i1.webp'
+import p7i2 from '../assets/p7-i2.webp'
+import p7i3 from '../assets/p7-i3.webp'
+import p7i4 from '../assets/p7-i4.webp'
+import p8i1 from '../assets/p8-i1.webp'
+import p8i2 from '../assets/p8-i2.webp'
+import p9i1 from '../assets/p9-i1.webp'
+import p9i2 from '../assets/p9-i2.webp'
+import p9i3 from '../assets/p9-i3.webp'
+import p9i4 from '../assets/p9-i4.webp'
+import p10i1 from '../assets/p10-i1.webp'
+import p10i2 from '../assets/p10-i2.webp'
+import p10i3 from '../assets/p10-i3.webp'
+import p10i4 from '../assets/p10-i4.webp'
+import p11m1 from '../assets/p11-meth1.webp'
+import p11m2 from '../assets/p11-meth2.webp'
+import p11m3 from '../assets/p11-meth3.webp'
+import p11m4 from '../assets/p11-meth4.webp'
+import p11m5 from '../assets/p11-meth5.webp'
+import p11m6 from '../assets/p11-meth6.webp'
+import p11m7 from '../assets/p11-meth7.webp'
+import p11m8 from '../assets/p11-meth8.webp'
+import p11m9 from '../assets/p11-meth9.webp'
+import p12d1 from '../assets/p12-d1.webp'
+import p12v1 from '../assets/p12-v1.webp'
+import p12v2 from '../assets/p12-v2.webp'
+import p12v3 from '../assets/p12-v3.webp'
+import p12v4 from '../assets/p12-v4.webp'
+import p12v5 from '../assets/p12-v5.webp'
+import p12v6 from '../assets/p12-v6.webp'
+import p12v7 from '../assets/p12-v7.webp'
+import p13spec1 from '../assets/p13-spec1.webp'
+import p13d1 from '../assets/p13-d1.webp'
+import p13d2 from '../assets/p13-d2.webp'
+import p13f1 from '../assets/p13-f1.webp'
 
 
 
@@ -109,7 +109,7 @@ c. This result showed a 41% increase in structural stiffness, confirming the sig
 conclusion: `This project successfully developed and implemented a computational framework for analyzing and improving EV battery enclosure designs. The strong agreement between the simulation results (a 41% stiffness increase from an enclosed design) and established industry trends (the shift toward structural CTP/CTC packs) validates the project's methodology. This work provides a robust and accessible foundation for engineers to further explore higher-order battery architectures and develop advanced models for safer, lighter, and more efficient electric vehicles.
     This work provides a robust foundation for further exploration. Future work will involve extending the framework to include vibration fatigue analysis to evaluate the long-term durability of the enclosure and its joints under operational loads. This will enable the development of more advanced, reliable, and lightweight models for safer and more efficient electric vehicles.`,
     skills: ["Simulia Abaqus", "SolidWorks"],
-    images: [p1Img1,p1Img2,p1Img3,p1Img4], // replace with imported images
+    images: [{ src: p1Img1, caption: "3D surface model in SolidWorks" },{ src: p1Img2, caption: "Antisymmetric mesh model in Abaqus" },{ src: p1Img3, caption: "Displacement for first mode" },{ src: p1Img4, caption: "Displacement for last mode" }], // replace with imported images
   },
   {
     id: 2,
@@ -155,7 +155,7 @@ The simulation produced a numerical SCF of 2.036, which showed strong agreement 
   },
   {
     id: 3,
-    image: p3Cover,          // Card thumbnail
+    image: p4Cover,          // Card thumbnail
     // images: [p1Img1],   // Gallery in detail view
     slug: "kinematic-hardening",
     title: "Low-Cycle Fatigue Simulation & Analysis",
@@ -172,7 +172,7 @@ a. Performing Finite Element Method (FEM) simulations in ABAQUS to predict the m
 b. Correlating the simulation results with experimental data to confirm the accuracy of the modeling approach.`,
 
 objectiveImages: [obj3Img1] ,
-  approach: `Explain the strategy or solution direction taken.`,
+  // approach: `Explain the strategy or solution direction taken.`,
 
   methodology: `
 a. Material and Experimental Data: The analysis was based on experimental test data for SA508 Gr.3 low-alloy steel. Material properties were referenced from ASME Section II, Part D , and the experimental data was sourced from displacement-controlled cyclic tests on notched Compact Tension (C(T)) specimens.
@@ -191,7 +191,7 @@ b. Accuracy: This represents a deviation of only 13%, validating that the FEA mo
 c. Stress Analysis: The simulation showed that the maximum Von Mises stress at the notch reached 653.96 MPa, exceeding the material's ultimate tensile strength of 610 MPa, which aligns with the predicted point of failure. The hysteresis loops from the force vs. displacement plot also captured the expected cyclic plastic behavior.`,
 
 validationImages: [val3Img1],
-  conclusion: `Key takeaways, impact, what was learned.`,
+  // conclusion: `Key takeaways, impact, what was learned.`,
     skills: ["Simulia Abaqus", "Matlab", "Solidworks"],
     images: [p3Img1],
     //report file
@@ -199,7 +199,7 @@ validationImages: [val3Img1],
   },
   {
     id: 4,
-    image: p4Cover,          // Card thumbnail
+    image: p3Cover,          // Card thumbnail
     // images: [p1Img1],   // Gallery in detail view  
     slug: "cvd-reactor-piping",
     title: "Reliance Industries Ltd. CVD Reactor Piping Development",
@@ -218,9 +218,9 @@ validationImages: [val3Img1],
 
   // validation: `Results, comparisons, metrics, what was verified.`,
 
-  conclusion: `Key takeaways, impact, what was learned.`,
+  // conclusion: `Key takeaways, impact, what was learned.`,
     skills: ["ANSYS SpaceClaim", "ANSYS"],
-    images: [p4i1 ,p4i2,p4i3,p4i4,p4i5,p4i6],
+    images: [{ src: p4i1, caption: "Piping geometry" } ,{ src: p4i2, caption: "Piping mesh model" },{ src: p4i3, caption: "One of the thermal boundary conditions" },{ src: p4i4, caption: "Thermal plot" },{ src: p4i5, caption: "One of the structural boundary conditions" },{ src: p4i6, caption: "Von Mises stress plot" }],
   },
   {
     id: 5,
@@ -253,7 +253,7 @@ validationImages: [val3Img1],
     // images: [p1Img1],   // Gallery in detail view
     slug: "shell-displacement-analysis",
     title: "Synloop Waste Heat Boiler",
-    shortDesc: "Project Overview: Design Developmentof a Vertical Synloop Boiler",
+    shortDesc: "Project Overview: Design Development of a Vertical Synloop Boiler",
     year: "2023",
     tags: ["FEA", "Shell Theory", "Computational"],
     // image: null,
@@ -286,7 +286,7 @@ d. Maximum distortion was located at the center of the tubesheet.`,
 
   conclusion: `The study successfully predicted the distortion in the tubesheet caused by the tube-to-tubesheet welding procedure. The key conclusion is that a maximum distortion of  ~0.8 mm is expected at the center of the tubesheet.`,
     skills: ["Simulia Abaqus"],
-    images: [p6i1,p6i2,p6i3],
+    images: [{ src: p6i1, caption: "3D model" },{ src: p6i2, caption: "Mesh model" },{ src: p6i3, caption: "Tubesheet distortion" }],
   },
   {
     id: 7,
@@ -330,7 +330,7 @@ c. The simulation also calculated the stress induced by welding, which was found
 
   conclusion: `The FEA study successfully predicted the distortion and stress in the CVD reactor shell that result from welding on spiral stiffeners. The simulation concludes that a maximum inward radial distortion of about 1.7 mm can be expected. It is important to acknowledge that these predicted values are based on a simulation that used certain approximations, particularly for material properties at high temperatures. Therefore, the actual distortion and stress values observed in the physical reactor may differ slightly from these findings.`,
     skills: ["Simulia Abaqus"],
-    images: [p7i1,p7i2,p7i3,p7i4],
+    images: [{ src: p7i1, caption: "3D model" },{ src: p7i2, caption: "FEA meshed model" },{ src: p7i3, caption: "Temperature plot of first weld bead" },{ src: p7i4, caption: "Radial distortion of entire shell due to welding" }],
   },
   {
     id: 8,
@@ -360,7 +360,7 @@ b. Structural analysis was conducted by applying pressures from ten different lo
 
   conclusion: `The tubesheets were analyzed for both thermal and mechanical loads, and all induced stresses were found to be below the allowable limits set by ASME Section VIII Div. 2. Therefore, the design of the primary and intermediate tubesheets is confirmed to be safe and acceptable.`,
     skills: ["ANSYS SpaceClaim", "ANSYS"],
-    images: [p8i1,p8i2],
+    images: [{ src: p8i1, caption: "3D model" },{ src: p8i2, caption: "Stress result" }],
   },
   {
     id: 9,
@@ -368,7 +368,7 @@ b. Structural analysis was conducted by applying pressures from ten different lo
     // images: [p1Img1],   // Gallery in detail view
     slug: "heat-exchanger-thermal",
     title: "Synloop Waste Heat Boiler",
-    shortDesc: "Design Developmentof a Vertical Synloop Boiler",
+    shortDesc: "Design Development of a Vertical Synloop Boiler",
     year: "2023",
     tags: ["CFD", "Thermal", "Heat Transfer"],
     // image: null,
@@ -393,7 +393,7 @@ b. Thermal Performance: The new design results in a moderate to low tube-sheet t
 
 c. Size and Weight: The new design allows for a smaller shell diameter and has a lower overall weight compared to the fountain design.`,
     skills: ["Simulia Abaqus"],
-    images: [p9i1,p9i2,p9i3,p9i4],
+    images: [{ src: p9i1, caption: "Axisymmetric 3D geometry in Abaqus" },{ src: p9i2, caption: "Temperature profile (thermal analysis)" },{ src: p9i3, caption: "Stress profile from thermal loads (thermal analysis)" },{ src: p9i4, caption: "Stress profile from thermal and pressure loads (thermo-structural analysis)" }],
   },
   {
     id: 10,
@@ -409,9 +409,9 @@ c. Size and Weight: The new design allows for a smaller shell diameter and has a
     description: `The successful clinical outcome of a dental implant hinges on achieving and maintaining stability, which is a direct result of osseointegration—the fusion between the implant and the patient's jawbone. Monitoring this stability is critical, as insufficient primary stability can lead to micromotions at the bone-implant interface, jeopardizing the healing process and potentially causing implant failure. While several methods exist to assess stability, traditional techniques are often invasive or subjective. Resonance Frequency Analysis (RFA), specifically using non-invasive electromagnetic excitation, has emerged as a practical and accurate method. However, there was a need to develop a more comprehensive understanding of the electromagnetic RFA technique itself. This research addresses this gap by moving beyond previous single-degree-of-freedom models to develop a more sophisticated two-degree-of-freedom (2 DOF) model to better represent the complex motions of a dental implant system.`,
 
     objective: `The primary objective of this research was to develop a two-degree-of-freedom (2 DOF) mathematical model of a dental implant prosthetic to evaluate its micro-displacement when subjected to electromagnetic excitation. The specific aims were to utilize this model to estimate the implant's resonance frequencies and the corresponding micro-displacements for both translational and angular motion, thereby verifying the functionality and accuracy of the electromagnetic RFA technique.`,
-  challenge: `Describe the problem or limitation being addressed.\n\nAdd a second paragraph if needed.`,
+  // challenge: `Describe the problem or limitation being addressed.\n\nAdd a second paragraph if needed.`,
 
-  approach: `Explain the strategy or solution direction taken.`,
+  // approach: `Explain the strategy or solution direction taken.`,
 
   methodology: `The methodology was centered on creating and simulating a 2 DOF mathematical model based on vibration theory and electromagnetism principles.
 
@@ -443,7 +443,7 @@ b. The study confirms that the 5 to 15 kHz frequency range is effective for asce
 
 c. The model addresses the need for a non-invasive method capable of detecting subtle changes in implant stability, which is fundamental to determining the short- and long-term clinical success of implant treatments.`,
     skills: ["Autodesk Fusion 360", "Simulia Abaqus", "Matlab"],
-    images: [p10i1,p10i2,p10i3,p10i4],
+    images: [{ src: p10i1, caption: "Mass damper system representation" },{ src: p10i2, caption: "Dental implant system" },{ src: p10i3, caption: "Electromagnetically excited SmartPeg" },{ src: p10i4, caption: "MATLAB code flowchart" }],
     //reserach paper link ? 
     paperUrl: "https://www.sciencedirect.com/science/article/pii/S2772671123002097",
   },
@@ -504,14 +504,14 @@ ISQ = 0.0091 * (RF) + 16.468`,
     skills: ["Simulia Abaqus", "Autodesk Fusion 360", "Matlab"],
     images: [],
     //report file?
-    reportUrl: "/reports/proj11-report.pdf",
+    reportUrl: "/reports/proj11report.pdf",
   },
   {
     id: 12,
     image: p12Cover,          // Card thumbnail
     // images: [p1Img1],   // Gallery in detail view
     slug: "gear-assembly-cad",
-    title: "FEA Validation of a Variable-Ratio Rack and Pinion Stee",
+    title: "FEA Validation of a Variable-Ratio Rack and Pinion Steering System",
     shortDesc: "An end-to-end design project improving vehicle maneuverability through the development and FEA validation of a variable-ratio rack and pinion steering system.",
     year: "2022",
     tags: ["CAD", "Gear Design", "Machine Elements"],
@@ -559,7 +559,7 @@ Pitch Circle Diameter (dp​): Calculated as 52.573 mm.
 5.2 CAD Modeling
 
 3D models were created for the following components based on the analytical calculations:`,
-calcImages:[p12d1],
+calcImages:[{ src: p12d1, caption: "Pinion, center rack and base rack geometry" }],
   validation: `
 A range of analyses were performed to verify the design's integrity. The results were then compared with the initial analytical calculations.
 
@@ -575,12 +575,12 @@ Contact Pressure Analysis: To find the pressure generated at the point of contac
 
 The FEA results closely aligned with the theoretical calculations, providing strong validation for the design. (Can be viewed from the report)
 `,
-validationImages: [p12v1,p12v2,p12v3,p12v4,p12v5,p12v6,p12v7],
+validationImages: [{ src: p12v1, caption: "Contact pressure analysis" },{ src: p12v2, caption: "Modal analysis (mode 7)" },{ src: p12v3, caption: "Reaction forces" },{ src: p12v4, caption: "Safety factor analysis" },{ src: p12v5, caption: "Von Mises on pinion" },{ src: p12v6, caption: "Von Mises on rack" },{ src: p12v7, caption: "Von Mises maximum value" }],
   conclusion: `The design of the variable-ratio rack and pinion steering system was successfully completed and validated. The close agreement between the analytical results and the FEA simulations confirmed the accuracy of the design calculations. The final design demonstrated a satisfactory factor of safety, and all stresses were well within the material's allowable limits, proving the design is safe and robust for its intended application. The modal analysis also successfully determined the natural frequencies of the system.`,
     skills: ["Autodesk Fusion 360"],
     images: [],
     //report? 
-    reportUrl: "/reports/proj12-report.pdf",
+    reportUrl: "/reports/proj12report.pdf",
   },
   {
     id: 13,
@@ -642,6 +642,6 @@ finalspecImages: [p13f1],
     skills: ["Autodesk Fusion 360"],
     images: [],
     //report file
-    reportUrl: `/reports/proj13-report.pdf`
+    reportUrl: `/reports/proj13report.pdf`
   },
 ];
