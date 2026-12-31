@@ -252,8 +252,8 @@ validationImages: [val3Img1],
     image: p6Cover,          // Card thumbnail
     // images: [p1Img1],   // Gallery in detail view
     slug: "shell-displacement-analysis",
-    title: "Synloop Waste Heat Boiler",
-    shortDesc: "Project Overview: Design Development of a Vertical Synloop Boiler",
+    title: "CVD Reactor: Tubesheet Distortion Analysis",
+    shortDesc: "Predicted the tubesheet distortion caused by tube-to-tubesheet welding, using finite element analysis in Abaqus.",
     year: "2023",
     tags: ["FEA", "Shell Theory", "Computational"],
     // image: null,
