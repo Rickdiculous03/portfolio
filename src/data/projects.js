@@ -156,7 +156,7 @@ The simulation produced a numerical SCF of 2.036, which showed strong agreement 
     skills: ["Fenics Project", "Python"],
     images: [],
     //report file
-    reportUrl: "/reports/proj2report.pdf",
+    reportUrl: "reports/proj2report.pdf",
   },
   {
     id: 3,
@@ -217,7 +217,7 @@ The work validated a finite element model in Abaqus against published experiment
     conclusion: `The Chaboche model was effective in simulating cyclic plasticity, and the agreement with the experiment supports using finite element analysis to predict low-cycle fatigue in SA508 Gr.3 steel. Future work is to complete the MATLAB least-squares method for finding the Chaboche parameters and to consider a detailed linear regression.`,
     skills: ["Simulia Abaqus", "Matlab"],
     images: [],
-    reportUrl: "/reports/proj3report.pdf",
+    reportUrl: "reports/proj3report.pdf",
   },
   {
     id: 4,
@@ -526,7 +526,7 @@ ISQ = 0.0091 * (RF) + 16.468`,
     skills: ["Simulia Abaqus", "Autodesk Fusion 360", "Matlab"],
     images: [],
     //report file?
-    reportUrl: "/reports/proj11report.pdf",
+    reportUrl: "reports/proj11report.pdf",
   },
   {
     id: 12,
@@ -602,7 +602,7 @@ validationImages: [{ src: p12v1, caption: "Contact pressure analysis" },{ src: p
     skills: ["Autodesk Fusion 360"],
     images: [],
     //report? 
-    reportUrl: "/reports/proj12report.pdf",
+    reportUrl: "reports/proj12report.pdf",
   },
   {
     id: 13,
@@ -664,6 +664,6 @@ finalspecImages: [p13f1],
     skills: ["Autodesk Fusion 360"],
     images: [],
     //report file
-    reportUrl: `/reports/proj13report.pdf`
+    reportUrl: `reports/proj13report.pdf`
   },
 ];
